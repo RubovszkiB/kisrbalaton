@@ -1,0 +1,16 @@
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.exe
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\utca.txt
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.deps.json
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.runtimeconfig.json
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.dll
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.pdb
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.AssemblyInfoInputs.cache
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.AssemblyInfo.cs
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.csproj.CoreCompileInputs.cache
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.sourcelink.json
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.dll
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\refint\ConsoleApp12.dll
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.pdb
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.genruntimeconfig.cache
+C:\Users\rbalazs\Desktop\oopadabazis\oopadabazis\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ref\ConsoleApp12.dll
